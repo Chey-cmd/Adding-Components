@@ -1,0 +1,70 @@
+/* ------------------------------------
+   Global & Page Background
+   THEME: High Contrast Professional (Light)
+------------------------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* Neutral Gray background for contrast against the paper */
+  background-color: #d1d5db;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  color: #000000; /* PURE BLACK Text */
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+/* ------------------------------------
+   CV Container (Clean White Paper)
+------------------------------------ */
+.cv-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 40px auto;
+
+  /* White surface for maximum readability */
+  background-color: #ffffff;
+  padding: 60px;
+  border-radius: 4px;
+
+  /* Sharp shadow for professional depth */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* ------------------------------------
+   Fade In Animation
+------------------------------------ */
+.fade-in {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ------------------------------------
+   Responsive Design
+------------------------------------ */
+@media (max-width: 768px) {
+  .cv-container {
+    width: 95%;
+    margin: 20px auto;
+    padding: 30px;
+  }
+}
+
+@media print {
+  body { background: none; }
+  .cv-container {
+    box-shadow: none;
+    margin: 0;
+    width: 100%;
+    border: none;
+  }
+}
